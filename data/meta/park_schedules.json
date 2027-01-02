@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-02",
+  "parks": {
+    "hk_disneyland": {
+      "open": "10:00",
+      "close": "21:00"
+    },
+    "hk_ocean_park": {
+      "open": "10:00",
+      "close": "19:00"
+    }
+  }
+}
