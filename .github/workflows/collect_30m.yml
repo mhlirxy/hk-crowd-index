@@ -1,7 +1,7 @@
 name: Collect 30m Snapshots
 
 on:
-  schedule:
+  # schedule:
     # HKT 08:00-23:30 (UTC 00:00-15:30): 每 30 分鐘
     # - cron: '0,30 0-15 * * *'
     # HKT 07:00, 07:30 (UTC 23:00, 23:30)
