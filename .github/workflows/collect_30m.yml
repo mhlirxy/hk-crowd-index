@@ -40,6 +40,9 @@ jobs:
       - name: Run high-frequency collector
         run: python scripts/collect_30m.py
 
+      - name: Enrich latest.json with weather, MTR & theme parks
+        run: python scripts/enrich_latest.py
+
       - name: Commit and push snapshots
         run: |
           git config user.name "github-actions[bot]"
