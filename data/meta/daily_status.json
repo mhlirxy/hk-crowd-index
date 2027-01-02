@@ -1,39 +1,35 @@
 {
-  "updated_at_hkt": "2027-01-02T09:25:29+08:00",
+  "updated_at_hkt": "2027-01-02T09:36:38+08:00",
   "tasks": {
     "immd_daily": {
       "status": "OK",
-      "rows": 64770,
-      "latest_date": "2026-12-31"
+      "rows": 64798,
+      "latest_date": "2027-01-01"
     },
     "hko_srs": {
       "status": "OK",
-      "saved": [
-        "2027-01.parquet"
-      ]
+      "saved": []
     },
     "hko_tide_qub": {
       "status": "OK",
-      "saved": [
-        "2027-01.parquet"
-      ]
+      "saved": []
     },
     "carpark_info": {
       "status": "OK",
       "rows": 590,
-      "changed": true,
+      "changed": false,
       "sha256_8": "84aaa181"
     },
     "det_info": {
       "status": "OK",
       "rows": 807,
-      "changed": true,
+      "changed": false,
       "sha256_8": "7ba8a2e9"
     },
     "meter_info": {
       "status": "OK",
       "rows": 20754,
-      "changed": true,
+      "changed": false,
       "sha256_8": "8bfdd266"
     }
   }
