@@ -1,0 +1,107 @@
+{
+  "generated_at_hkt": "2027-01-02T10:14:27+08:00",
+  "dt": "2027-01-02",
+  "overall_status": "ok",
+  "counts": {
+    "ok": 10,
+    "warn": 0,
+    "error": 0
+  },
+  "metrics": {
+    "live_ok": "11/11",
+    "latest_age_min": 13,
+    "compacted_days": 0,
+    "snaps_yday": 0,
+    "calibration_target_days": 14,
+    "immd_latest_date": "2027-01-01",
+    "cn_years": [
+      2026,
+      2027
+    ],
+    "data_mb": 2.7,
+    "parquet_mb": 0.0,
+    "avg_mb_per_day": null,
+    "est_month_mb": null
+  },
+  "checks": [
+    {
+      "id": "latest_freshness",
+      "label": "即時快照新鮮度",
+      "status": "ok",
+      "value": "13 分鐘前",
+      "detail": "2027-01-02T10:00:36+08:00"
+    },
+    {
+      "id": "live_sources",
+      "label": "高頻端點狀態",
+      "status": "ok",
+      "value": "11/11 正常",
+      "detail": ""
+    },
+    {
+      "id": "places_quality",
+      "label": "景點評分品質",
+      "status": "ok",
+      "value": "20/20 完整",
+      "detail": ""
+    },
+    {
+      "id": "daily_tasks",
+      "label": "每日低頻任務",
+      "status": "ok",
+      "value": "7/7 正常",
+      "detail": "2027-01-02T10:14:22+08:00"
+    },
+    {
+      "id": "compact_yday",
+      "label": "昨日 Parquet 轉檔",
+      "status": "ok",
+      "value": "待首日累積",
+      "detail": "尚無 2027-01-01 歷史檔"
+    },
+    {
+      "id": "immd_daily",
+      "label": "入境處每日客流",
+      "status": "ok",
+      "value": "64,798 列",
+      "detail": "最新 2027-01-01（落後 1 天）"
+    },
+    {
+      "id": "calendar_auto",
+      "label": "兩地假期表",
+      "status": "ok",
+      "value": "101 特殊日",
+      "detail": "CN 已涵蓋 [2026, 2027]"
+    },
+    {
+      "id": "monthly_astro",
+      "label": "日出日落／潮汐",
+      "status": "ok",
+      "value": "2027-01 就緒",
+      "detail": ""
+    },
+    {
+      "id": "static_cache",
+      "label": "靜態位置快取",
+      "status": "ok",
+      "value": "3/3 座標完整",
+      "detail": ""
+    },
+    {
+      "id": "storage",
+      "label": "Repo 數據體積",
+      "status": "ok",
+      "value": "2.70 MB",
+      "detail": "Parquet 0.00 / Master 0.96 / Cache 1.39 MB"
+    }
+  ],
+  "history": [
+    {
+      "dt": "2027-01-02",
+      "status": "ok",
+      "snaps_yday": 0,
+      "live_ok": "11/11",
+      "data_mb": 2.7
+    }
+  ]
+}
