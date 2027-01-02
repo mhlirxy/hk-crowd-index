@@ -1,9 +1,6 @@
 name: Daily Compact & Low-Freq Collect
 
 on:
-  # schedule:
-    # HKT 04:15 (UTC 20:15)
-    # - cron: '15 20 * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,15 +28,22 @@ jobs:
           cache-dependency-path: requirements.txt
 
       - name: Install dependencies
+        id: install
         run: pip install --no-input -r requirements.txt
 
       - name: Compact previous days JSONL to Parquet
         run: python scripts/compact_daily.py
 
       - name: Collect daily & monthly datasets
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: python scripts/collect_daily.py
 
+      - name: Run automated health check
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: python scripts/health_check.py
+
       - name: Commit and push daily artifacts
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -48,7 +52,7 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore(daily): compact & master update $(TZ=Asia/Hong_Kong date '+%Y-%m-%d HKT')"
+          git commit -m "chore(daily): compact, master & health $(TZ=Asia/Hong_Kong date '+%Y-%m-%d HKT')"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin main && exit 0
             sleep 5
